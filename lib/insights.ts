@@ -115,6 +115,7 @@ export const partnershipPlaybook = {
 export const insights: InsightRecord[] = [
   {
     slug: "from-insight-to-innovation-what-comes-next",
+    linkedinDiscussionUrl: "https://www.linkedin.com/pulse/from-insight-innovation-what-comes-next-bloomshield-bloomshield-cic-gopwe",
     href: "/insights/innovation-in-practice/from-insight-to-innovation-what-comes-next",
     title: "From Insight to Innovation: What Comes Next for BloomShield",
     area: "Innovation in Practice",
