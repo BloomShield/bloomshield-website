@@ -290,7 +290,7 @@ export default function InsightsPage() {
           <h2 className="mt-7 font-display text-3xl font-semibold">{item.title}</h2>
           <p className="mt-4 max-w-xl text-lg leading-8 text-slate-600">{item.copy}</p>
           <Link href={heraldArticle.href!} className="group mt-8 block overflow-hidden rounded-2xl border border-teal-900/10 bg-[#f7f5ef]">
-            <Image src={heraldArticle.image!} alt={heraldArticle.imageAlt!} width={1672} height={941} sizes="(min-width: 1024px) 50vw, 100vw" className="h-auto w-full object-contain" />
+            <Image src="/images/insights/from-insight-to-innovation-card.png" alt="From Insight to Innovation BloomShield CIC editorial preview featuring the four innovation icons" width={1672} height={941} sizes="(min-width: 1024px) 50vw, 100vw" className="h-auto w-full object-contain" />
             <div className="p-6"><p className="text-xs font-bold uppercase tracking-widest text-teal-700">Editorial Outlook · <time dateTime="2026-12-09">9 December 2026</time></p><h3 className="mt-4 font-display text-2xl font-semibold">{heraldArticle.title}</h3><p className="mt-4 leading-7 text-slate-600">{heraldArticle.description}</p><span className="mt-5 inline-flex items-center gap-2 font-bold text-teal-700">Read the editorial <ArrowRight aria-hidden="true" size={19}/></span></div>
           </Link>
           <Link href={screenConnectArticle.href!} className="group mt-8 block overflow-hidden rounded-2xl border border-teal-900/10 bg-[#f7f5ef]">
