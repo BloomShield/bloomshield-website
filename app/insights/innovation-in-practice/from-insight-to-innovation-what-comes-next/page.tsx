@@ -52,7 +52,7 @@ export default function FromInsightToInnovationPage() {
       standfirst={article.description}
       image={article.image!}
       imageAlt={article.imageAlt!}
-      heroClassName="aspect-[1672/941]"
+      heroClassName="aspect-[1752/897]"
       heroImageClassName="object-contain object-center"
       domains={["People", "Partnerships", "Systems", "Innovation", "Equity", "Impact"]}
       tags={article.tags}
