@@ -113,6 +113,32 @@ export const partnershipPlaybook = {
 };
 
 export const insights: InsightRecord[] = [
+  {
+    slug: "from-insight-to-innovation-what-comes-next",
+    href: "/insights/innovation-in-practice/from-insight-to-innovation-what-comes-next",
+    title: "From Insight to Innovation: What Comes Next for BloomShield",
+    area: "Innovation in Practice",
+    crossTags: ["Editorial Outlook", "Cancer Equity", "Implementation Science", "Digital Health"],
+    status: "published",
+    description: "As 2026 draws to a close, National Lottery funding is helping BloomShield move from examining cancer inequalities towards community implementation, responsible innovation and practical learning.",
+    image: "/images/insights/overview-hero-banner.png",
+    imageAlt: "BloomShield Insights editorial masthead on evidence, policy, implementation and impact.",
+    publishedAt: "9 December 2026",
+    publishedAtIso: "2026-12-09",
+    authorIds: ["bloomshield-cic"],
+    tags: ["BloomShield Insights", "Editorial Outlook", "National Lottery Community Fund", "ScreenSmart Communities Kent", "Cancer Equity", "FemTech", "Implementation Science"],
+    seoTitle: "From Insight to Innovation: What Comes Next for BloomShield | BloomShield Insights",
+    seoDescription: "National Lottery funding helps catalyse BloomShield's move from cancer inequality analysis to community delivery, digital innovation and a new editorial chapter for 2027.",
+    canonicalUrl: "/insights/innovation-in-practice/from-insight-to-innovation-what-comes-next",
+    socialImage: "/images/insights/overview-hero-banner.png",
+    socialImageAlt: "BloomShield Insights masthead: ideas, evidence, policy, implementation and impact.",
+    socialImageWidth: 1672,
+    socialImageHeight: 941,
+    socialImageType: "image/png",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09"
+  },
+
 {
   "slug": "islington-cancer-screening-gap",
   "linkedinDiscussionUrl": "https://www.linkedin.com/pulse/local-lens-010-london-islington-case-study-dr-femi-olaleye-mb-chb-mba-8r0he",
