@@ -32,6 +32,7 @@ const areaPresentation = [
 ] as const;
 
 export default function InsightsPage() {
+  const heraldArticle = insights.find(item => item.slug === "from-insight-to-innovation-what-comes-next")!;
   const screenConnectArticle = insights.find(item => item.slug === "screenconnect-digital-research-demonstrator")!;
   const cancerTreatmentArticle = insights.find(item => item.slug === "diagnosed-how-long-until-cancer-treatment-begins")!;
   const cancerDiagnosisArticle = insights.find(item => item.slug === "england-diagnosing-more-cancer-are-we-catching-it-earlier")!;
@@ -288,6 +289,10 @@ export default function InsightsPage() {
           <CircleDotDashed className="text-[#9b7125]" aria-hidden="true" />
           <h2 className="mt-7 font-display text-3xl font-semibold">{item.title}</h2>
           <p className="mt-4 max-w-xl text-lg leading-8 text-slate-600">{item.copy}</p>
+          <Link href={heraldArticle.href!} className="group mt-8 block overflow-hidden rounded-2xl border border-teal-900/10 bg-[#f7f5ef]">
+            <Image src={heraldArticle.image!} alt={heraldArticle.imageAlt!} width={1672} height={941} sizes="(min-width: 1024px) 50vw, 100vw" className="h-auto w-full object-contain" />
+            <div className="p-6"><p className="text-xs font-bold uppercase tracking-widest text-teal-700">Editorial Outlook · <time dateTime="2026-12-09">9 December 2026</time></p><h3 className="mt-4 font-display text-2xl font-semibold">{heraldArticle.title}</h3><p className="mt-4 leading-7 text-slate-600">{heraldArticle.description}</p><span className="mt-5 inline-flex items-center gap-2 font-bold text-teal-700">Read the editorial <ArrowRight aria-hidden="true" size={19}/></span></div>
+          </Link>
           <Link href={screenConnectArticle.href!} className="group mt-8 block overflow-hidden rounded-2xl border border-teal-900/10 bg-[#f7f5ef]">
             <Image src={screenConnectArticle.image!} alt={screenConnectArticle.imageAlt!} width={1448} height={1086} sizes="(min-width: 1024px) 50vw, 100vw" className="h-auto w-full object-contain" />
             <div className="p-6"><p className="text-xs font-bold uppercase tracking-widest text-teal-700">Research &amp; Innovation · <time dateTime="2026-11-01">1 November 2026</time></p><h3 className="mt-4 font-display text-2xl font-semibold">{screenConnectArticle.title}</h3><p className="mt-4 leading-7 text-slate-600">{screenConnectArticle.description}</p><span className="mt-5 inline-flex items-center gap-2 font-bold text-teal-700">Read the unveiling <ArrowRight aria-hidden="true" size={19}/></span></div>
