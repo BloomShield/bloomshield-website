@@ -72,7 +72,7 @@ export default function FromInsightToInnovationPage() {
       <p>Through our <em>Local Lens</em> series, we have examined how the circumstances of different communities shape opportunities for cancer prevention, early detection and timely care. These explorations have reinforced a central conviction: understanding health inequalities is essential, but understanding alone cannot close the gaps.</p>
       <p>The next challenge is translating evidence into meaningful action.</p>
 
-      <h2>A turning point: from evidence to implementation</h2>
+      <h2 className="!mt-12 sm:!mt-14">A turning point: from evidence to implementation</h2>
       <p>That transition has received a significant boost.</p>
       <p>BloomShield CIC has secured funding from <strong>The National Lottery Community Fund</strong> to deliver <strong>ScreenSmart Communities™ Kent</strong>, a 12-month community cancer awareness and screening engagement programme.</p>
       <p>Made possible thanks to National Lottery players, the award represents more than financial support. It provides an opportunity to translate our community-centred public-health approach into structured delivery, working alongside local organisations, community champions and trusted networks.</p>
