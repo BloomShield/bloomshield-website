@@ -56,7 +56,14 @@ export default function FromInsightToInnovationPage() {
       heroImageClassName="object-contain object-center"
       domains={["People", "Partnerships", "Systems", "Innovation", "Equity", "Impact"]}
       tags={article.tags}
-      linkedinDiscussionTitle="Continue the conversation on LinkedIn"
+      linkedinDiscussionUrl={article.linkedinDiscussionUrl}
+      linkedinBeforeContact
+      linkedinDiscussionCard
+      linkedinDiscussionImage="/images/insights/from-insight-to-innovation-square.png"
+      linkedinDiscussionImageClassName="object-contain"
+      linkedinDiscussionTitle="Join the discussion on LinkedIn"
+      linkedinDiscussionDescription="Continue the conversation on evidence, innovation and community implementation."
+      linkedinDiscussionLinkLabel="Read the LinkedIn article"
       engagementContactLabel="Partner with BloomShield"
       references={[]}
       relatedContent={<section className="insight-article-end-section"><h2>Explore the next chapter</h2><p>Discover our evolving research direction and community-centred programmes.</p><p><Link href="/research/screenconnect">Explore ScreenConnect Digital™</Link></p><p><Link href="/programmes/screensmart-communities">Explore ScreenSmart Communities™ Kent</Link></p></section>}
