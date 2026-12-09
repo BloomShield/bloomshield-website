@@ -59,7 +59,7 @@ export default function FromInsightToInnovationPage() {
       linkedinDiscussionTitle="Continue the conversation on LinkedIn"
       engagementContactLabel="Partner with BloomShield"
       references={[]}
-      relatedContent={<section className="insight-article-end-section"><h2>Explore the next chapter</h2><p>Discover our evolving research direction and community-centred programmes.</p><p><Link href="/research/screenconnect">Explore ScreenConnect Digital™</Link></p><p><Link href="/programmes/screensmart-communities-kent">Explore ScreenSmart Communities™ Kent</Link></p></section>}
+      relatedContent={<section className="insight-article-end-section"><h2>Explore the next chapter</h2><p>Discover our evolving research direction and community-centred programmes.</p><p><Link href="/research/screenconnect">Explore ScreenConnect Digital™</Link></p><p><Link href="/programmes/screensmart-communities">Explore ScreenSmart Communities™ Kent</Link></p></section>}
     >
       <p>Throughout 2026, <strong>BloomShield Insights</strong> has explored the complex relationship between cancer outcomes, geography, deprivation and access to healthcare.</p>
       <p>Through our <em>Local Lens</em> series, we have examined how the circumstances of different communities shape opportunities for cancer prevention, early detection and timely care. These explorations have reinforced a central conviction: understanding health inequalities is essential, but understanding alone cannot close the gaps.</p>
