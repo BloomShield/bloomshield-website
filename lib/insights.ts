@@ -132,8 +132,8 @@ export const insights: InsightRecord[] = [
     canonicalUrl: "/insights/innovation-in-practice/from-insight-to-innovation-what-comes-next",
     socialImage: "/images/insights/from-insight-to-innovation-square.png",
     socialImageAlt: "BloomShield CIC From Insight to Innovation social graphic featuring four named innovation applications.",
-    socialImageWidth: 1248,
-    socialImageHeight: 1248,
+    socialImageWidth: 1254,
+    socialImageHeight: 1254,
     socialImageType: "image/png",
     datePublished: "2026-12-09",
     dateModified: "2026-12-09"
