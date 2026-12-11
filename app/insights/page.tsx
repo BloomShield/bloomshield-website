@@ -81,11 +81,14 @@ export default function InsightsPage() {
           <p className="max-w-2xl text-lg leading-8 text-slate-600">Our collections connect evidence and lived experience over time—building practical understanding across people, partnerships, systems, innovation, equity and impact.</p>
         </div>
 
-        <Link href={femtechArticle.href!} className="group mt-10 block rounded-[2rem] border border-teal-900/10 bg-[#f7f5ef] p-7 transition hover:border-teal-700/40 hover:shadow-lg sm:p-9">
+        <Link href={femtechArticle.href!} className="group mt-10 block overflow-hidden rounded-[2rem] border border-teal-900/10 bg-[#f7f5ef] transition hover:border-teal-700/40 hover:shadow-lg">
+          <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#073b3b]"><Image src="/images/insights/femtech-part1-card.png" alt="FemTech and the Missing Prevention Conversation: prevention, screening access and possibilities for navigation support" fill sizes="(min-width: 1024px) 1050px, 100vw" className="object-cover transition duration-300 group-hover:scale-[1.015]" /></div>
+          <div className="p-7 sm:p-9">
           <p className="eyebrow">New · The FemTech Ecosystem · Part 1 of 3</p>
           <h3 className="mt-4 font-display text-3xl font-semibold text-ink">{femtechArticle.title}</h3>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-600">{femtechArticle.description}</p>
           <span className="mt-5 inline-flex items-center gap-2 font-bold text-teal-700">Read Part 1 <ArrowRight aria-hidden="true" size={19}/></span>
+          </div>
         </Link>
         <LungCancerAwarenessCollection /><BreastCancerAwarenessCollection />
         <article className="mt-12 overflow-hidden rounded-[2.5rem] bg-[#082f36] text-white shadow-soft">
