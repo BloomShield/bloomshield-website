@@ -22,6 +22,7 @@ type InsightArticleProps = {
   imageAlt?: string;
   heroClassName?: string;
   heroImageClassName?: string;
+  editorialHeroFirst?: boolean;
   domains: string[];
   ccpeLens?: string[];
   tags?: string[];
@@ -47,18 +48,19 @@ type InsightArticleProps = {
   next?: { label: string; href: string };
 };
 
-export function InsightArticle({ category, crossTag, title, subtitle, articleSlug, date, dateIso, readTime, authors, publisher, standfirst, image, imageAlt, heroClassName = "aspect-[16/9]", heroImageClassName = "object-cover", domains, ccpeLens, tags, reflectionQuestion, linkedinDiscussionUrl, linkedinDiscussionTitle = "Join the conversation on LinkedIn", linkedinDiscussionDescription = "Share your perspective and tag BloomShield CIC.", linkedinDiscussionLinkLabel, linkedinDiscussionCard = false, linkedinDiscussionImage = "/images/insights/local-lens-greater-manchester-card-v2.png", linkedinDiscussionImageClassName = "object-cover", linkedinBeforeContact = false, engagementContactLabel = "Contact BloomShield", children, interactionsAfterManuscript = false, supportingEditorial, contextualCta, relatedContent, implementationLesson, references, referencesHeading = "References and source links", previous, next }: InsightArticleProps) {
+export function InsightArticle({ category, crossTag, title, subtitle, articleSlug, date, dateIso, readTime, authors, publisher, standfirst, image, imageAlt, heroClassName = "aspect-[16/9]", heroImageClassName = "object-cover", editorialHeroFirst = false, domains, ccpeLens, tags, reflectionQuestion, linkedinDiscussionUrl, linkedinDiscussionTitle = "Join the conversation on LinkedIn", linkedinDiscussionDescription = "Share your perspective and tag BloomShield CIC.", linkedinDiscussionLinkLabel, linkedinDiscussionCard = false, linkedinDiscussionImage = "/images/insights/local-lens-greater-manchester-card-v2.png", linkedinDiscussionImageClassName = "object-cover", linkedinBeforeContact = false, engagementContactLabel = "Contact BloomShield", children, interactionsAfterManuscript = false, supportingEditorial, contextualCta, relatedContent, implementationLesson, references, referencesHeading = "References and source links", previous, next }: InsightArticleProps) {
   return <InsightsShell>
     <InsightsAnalytics articleTitle={title} articleSlug={articleSlug} contentSection={category} trackArticle />
     <article data-insights-article>
       <header className="bg-[#f7f5ef]">
-        <div className="container-page py-14 md:py-20">
+        <div className={editorialHeroFirst ? "container-page pt-9 pb-8 md:pt-14 md:pb-12" : "container-page py-14 md:py-20"}>
           <Link href="/insights" className="inline-flex items-center gap-2 text-sm font-bold text-teal-700 hover:text-teal-900"><ArrowLeft aria-hidden="true" size={18}/> All Insights</Link>
           <div className="mt-10 flex flex-wrap items-center gap-3 text-xs font-extrabold uppercase tracking-[.15em] text-teal-700"><span className="rounded-full border border-teal-700/25 px-4 py-2">{category}</span><span>{crossTag}</span></div>
-          <h1 className="mt-7 max-w-5xl font-display text-4xl font-semibold leading-[1.1] tracking-[-.035em] text-ink sm:text-5xl lg:text-[3.5rem]">{title}</h1>
-          {subtitle ? <p className="mt-4 max-w-4xl font-display text-2xl font-semibold leading-tight text-teal-900 sm:text-3xl">{subtitle}</p> : null}
-          <p className="mt-8 max-w-[52rem] border-l-2 border-[#b9892f] pl-5 text-[1.2rem] leading-8 text-slate-700 sm:pl-7 sm:text-[1.4rem] sm:leading-9">{standfirst}</p>
-          <div className="mt-9 max-w-[52rem] border-t border-teal-900/10 pt-7">
+          <h1 className={editorialHeroFirst ? "mt-6 max-w-5xl font-display text-[2.4rem] font-semibold leading-[1.09] tracking-[-.035em] text-ink sm:text-5xl lg:text-[3.5rem]" : "mt-7 max-w-5xl font-display text-4xl font-semibold leading-[1.1] tracking-[-.035em] text-ink sm:text-5xl lg:text-[3.5rem]"}>{title}</h1>
+          {subtitle ? <p className={editorialHeroFirst ? "mt-5 max-w-4xl font-display text-xl font-medium leading-snug text-teal-900 sm:text-2xl" : "mt-4 max-w-4xl font-display text-2xl font-semibold leading-tight text-teal-900 sm:text-3xl"}>{subtitle}</p> : null}
+          {editorialHeroFirst && image ? <figure className="mt-7 overflow-hidden rounded-2xl bg-teal-900 shadow-[0_18px_48px_-30px_rgba(3,56,55,.45)] sm:mt-9"><div className={`relative ${heroClassName}`}><Image src={image} alt={imageAlt ?? ""} fill sizes="(min-width: 1240px) 1150px, 100vw" className={heroImageClassName} priority /></div></figure> : null}
+          {!editorialHeroFirst ? <p className="mt-8 max-w-[52rem] border-l-2 border-[#b9892f] pl-5 text-[1.2rem] leading-8 text-slate-700 sm:pl-7 sm:text-[1.4rem] sm:leading-9">{standfirst}</p> : null}
+          <div className={editorialHeroFirst ? "mt-6 max-w-[52rem] border-t border-teal-900/10 pt-5" : "mt-9 max-w-[52rem] border-t border-teal-900/10 pt-7"}>
             <p className="text-lg text-slate-700">By <strong className="text-ink">{authors.map(author => author.name).join(" & ")}</strong></p>
             {authors.map(author => <p key={author.id} className="mt-2 text-sm italic leading-6 text-slate-600">{[author.credentials, author.affiliation].filter(Boolean).join(" | ")}</p>)}
             <time dateTime={dateIso} className="mt-3 block text-sm italic text-slate-600">{date}</time>
@@ -66,7 +68,7 @@ export function InsightArticle({ category, crossTag, title, subtitle, articleSlu
             <p className="mt-4 text-xs font-bold uppercase tracking-[.14em] text-teal-700">Published by {publisher}</p>
           </div>
         </div>
-        {image ? <div className="container-page pb-12 md:pb-16"><div className={`relative ${heroClassName} overflow-hidden rounded-[1.5rem] bg-teal-900`}><Image src={image} alt={imageAlt ?? ""} fill sizes="(min-width: 1240px) 1150px, 100vw" className={heroImageClassName} priority /></div></div> : null}
+        {!editorialHeroFirst && image ? <div className="container-page pb-12 md:pb-16"><div className={`relative ${heroClassName} overflow-hidden rounded-[1.5rem] bg-teal-900`}><Image src={image} alt={imageAlt ?? ""} fill sizes="(min-width: 1240px) 1150px, 100vw" className={heroImageClassName} priority /></div></div> : null}
       </header>
 
       <div className="container-page grid gap-12 py-16 lg:grid-cols-[minmax(0,1fr)_15.5rem] lg:py-24">
