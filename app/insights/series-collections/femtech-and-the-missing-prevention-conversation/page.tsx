@@ -85,6 +85,7 @@ export default function FemTechMissingPreventionPage() {
       standfirst={article.description}
       image={article.image!}
       imageAlt={article.imageAlt!}
+      editorialHeroFirst
       heroClassName="aspect-[16/9]"
       heroImageClassName="object-contain object-center"
       domains={["People", "Partnerships", "Systems", "Innovation", "Equity", "Impact"]}
