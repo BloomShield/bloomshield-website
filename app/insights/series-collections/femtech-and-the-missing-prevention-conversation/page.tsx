@@ -107,7 +107,8 @@ export default function FemTechMissingPreventionPage() {
       <p>Yet an important question deserves greater prominence: <strong>how much of this innovation is helping women prevent disease, detect health problems earlier and navigate their way into appropriate care?</strong></p>
       <p>The distinction matters. Innovation is not simply about developing technology. It is about improving health.</p>
 
-      <h2 className="!mt-12 sm:!mt-14">Prevention deserves a bigger place</h2>
+      <div aria-hidden="true" className="mt-12 mb-6 h-px w-12 bg-[#b9892f] sm:mt-14" />
+      <h2 className="!mt-0">Prevention deserves a bigger place</h2>
       <p>FemTech is not exclusively concerned with consumer wellness or reproductive health. Its potential extends into disease prevention, screening, early diagnosis and long-term health management.</p>
       <p>Consider cervical cancer.</p>
       <p>The World Health Organization&apos;s global elimination strategy establishes three targets for 2030: 90% HPV vaccination coverage among girls by age 15, 70% screening coverage at the recommended ages, and appropriate treatment for 90% of women identified with cervical disease.</p>
