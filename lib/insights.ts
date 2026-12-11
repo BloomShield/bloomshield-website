@@ -114,6 +114,34 @@ export const partnershipPlaybook = {
 
 export const insights: InsightRecord[] = [
   {
+    slug: "femtech-and-the-missing-prevention-conversation",
+    href: "/insights/series-collections/femtech-and-the-missing-prevention-conversation",
+    title: "FemTech and the Missing Prevention Conversation",
+    area: "Series & Collections",
+    collection: "The FemTech Ecosystem: From Innovation to Impact",
+    seriesPosition: 1,
+    crossTags: ["Women's Health", "Prevention", "Digital Health", "Implementation Science"],
+    status: "published",
+    description: "Women's health innovation is advancing. But prevention, early detection, screening navigation and equitable access need a more central place in the FemTech conversation.",
+    image: "/images/insights/femtech-part1-hero.jpg",
+    imageAlt: "BloomShield Insights FemTech Part 1 editorial hero contrasting the challenges of a cervical screening invitation with the possibilities of accessible information and navigation support.",
+    publishedAt: "11 December 2026",
+    publishedAtIso: "2026-12-11",
+    authorIds: ["bloomshield-cic"],
+    tags: ["FemTech", "Women's Health", "Cervical Cancer Prevention", "Screening Equity", "Digital Health", "Implementation Science"],
+    seoTitle: "FemTech and the Missing Prevention Conversation | BloomShield Insights",
+    seoDescription: "Part 1 of the FemTech Ecosystem: why prevention, early detection, screening navigation and equitable access should be central to women's health innovation.",
+    canonicalUrl: "/insights/series-collections/femtech-and-the-missing-prevention-conversation",
+    socialImage: "/images/insights/femtech-part1-square.png",
+    socialImageAlt: "FemTech and the Missing Prevention Conversation, Part 1 of 3 — BloomShield Insights.",
+    socialImageWidth: 1200,
+    socialImageHeight: 1200,
+    socialImageType: "image/png",
+    datePublished: "2026-12-11",
+    dateModified: "2026-12-11"
+  },
+
+  {
     slug: "from-insight-to-innovation-what-comes-next",
     linkedinDiscussionUrl: "https://www.linkedin.com/pulse/from-insight-innovation-what-comes-next-bloomshield-bloomshield-cic-gopwe",
     href: "/insights/innovation-in-practice/from-insight-to-innovation-what-comes-next",
