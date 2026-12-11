@@ -81,7 +81,7 @@ export default function InsightsPage() {
           <p className="max-w-2xl text-lg leading-8 text-slate-600">Our collections connect evidence and lived experience over time—building practical understanding across people, partnerships, systems, innovation, equity and impact.</p>
         </div>
 
-        <Link href={femtechArticle.href!} className="group mt-10 block overflow-hidden rounded-[2rem] border border-teal-900/10 bg-[#f7f5ef] transition hover:border-teal-700/40 hover:shadow-lg">
+        <Link href={femtechArticle.href!} className="group mt-10 block overflow-hidden rounded-[2rem] border border-teal-900/10 bg-white transition hover:border-teal-700/40 hover:shadow-lg">
           <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#073b3b]"><Image src="/images/insights/femtech-part1-card.png" alt="FemTech and the Missing Prevention Conversation: prevention, screening access and possibilities for navigation support" fill sizes="(min-width: 1024px) 1050px, 100vw" className="object-cover transition duration-300 group-hover:scale-[1.015]" /></div>
           <div className="p-7 sm:p-9">
           <p className="eyebrow">New · The FemTech Ecosystem · Part 1 of 3</p>
