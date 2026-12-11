@@ -101,7 +101,7 @@ export default function FemTechMissingPreventionPage() {
       engagementContactLabel="Contact BloomShield"
       relatedContent={<section className="insight-article-end-section"><h2>The FemTech Ecosystem</h2><p>Part 1 of a three-part editorial series on prevention, evidence and the partnerships needed to turn innovation into impact.</p><Link href={collection}>Explore Series &amp; Collections</Link></section>}
     >
-      <p>Women's health innovation is experiencing renewed attention. From menstrual health and fertility tracking to menopause support, diagnostics and digitally enabled care, FemTech is creating opportunities to address health needs that have historically received insufficient attention.</p>
+      <p>Women&apos;s health innovation is experiencing renewed attention. From menstrual health and fertility tracking to menopause support, diagnostics and digitally enabled care, FemTech is creating opportunities to address health needs that have historically received insufficient attention.</p>
       <p>This is welcome progress.</p>
       <p>Yet an important question deserves greater prominence: <strong>how much of this innovation is helping women prevent disease, detect health problems earlier and navigate their way into appropriate care?</strong></p>
       <p>The distinction matters. Innovation is not simply about developing technology. It is about improving health.</p>
@@ -109,7 +109,7 @@ export default function FemTechMissingPreventionPage() {
       <h2 className="!mt-12 sm:!mt-14">Prevention deserves a bigger place</h2>
       <p>FemTech is not exclusively concerned with consumer wellness or reproductive health. Its potential extends into disease prevention, screening, early diagnosis and long-term health management.</p>
       <p>Consider cervical cancer.</p>
-      <p>The World Health Organization's global elimination strategy establishes three targets for 2030: 90% HPV vaccination coverage among girls by age 15, 70% screening coverage at the recommended ages, and appropriate treatment for 90% of women identified with cervical disease.</p>
+      <p>The World Health Organization&apos;s global elimination strategy establishes three targets for 2030: 90% HPV vaccination coverage among girls by age 15, 70% screening coverage at the recommended ages, and appropriate treatment for 90% of women identified with cervical disease.</p>
       <p>These targets demonstrate something fundamental: prevention, screening and treatment must function as a connected system.</p>
       <p>A digital innovation that helps women understand screening, access services or complete necessary follow-up could have meaningful public-health value.</p>
       <p>But only if it demonstrably improves those processes.</p>
@@ -155,7 +155,7 @@ export default function FemTechMissingPreventionPage() {
       <p>It also means asking different questions.</p>
       <p>Who is this innovation designed to reach? Which barrier does it address? What evidence supports its intended use? Can it work within existing services? And how will we know whether it improves access or outcomes?</p>
       <p>These questions should shape investment, evaluation and implementation.</p>
-      <p>FemTech has an important role to play in the future of women's health. Its greatest contribution may come not only from technologies that help women understand their bodies, but also from innovations that enable more women to benefit from prevention and timely healthcare.</p>
+      <p>FemTech has an important role to play in the future of women&apos;s health. Its greatest contribution may come not only from technologies that help women understand their bodies, but also from innovations that enable more women to benefit from prevention and timely healthcare.</p>
       <blockquote><p><strong>The next frontier for FemTech should not simply be smarter technology. It should be more equitable prevention, earlier detection and better health outcomes.</strong></p></blockquote>
     </InsightArticle>
   </>;
