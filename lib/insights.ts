@@ -115,6 +115,7 @@ export const partnershipPlaybook = {
 export const insights: InsightRecord[] = [
   {
     slug: "femtech-and-the-missing-prevention-conversation",
+    linkedinDiscussionUrl: "https://lnkd.in/p/emUaUvg6",
     href: "/insights/series-collections/femtech-and-the-missing-prevention-conversation",
     title: "FemTech and the Missing Prevention Conversation",
     area: "Series & Collections",
