@@ -22,10 +22,11 @@ export default function SeriesCollectionsPage(){return <InsightsShell><InsightsC
     </div>
   </Link>
 </section><section className="mt-8 overflow-hidden rounded-[2rem] border border-teal-900/10 bg-white shadow-[0_18px_45px_-35px_rgba(12,64,56,.45)]">
-  <Link href="/insights/series-collections/beyond-the-app-putting-women-at-the-centre-of-femtech-innovation" className="group block p-7 sm:p-10">
-    <p className="eyebrow">The FemTech Ecosystem · Part 2 of 3</p>
+  <Link href="/insights/series-collections/beyond-the-app-putting-women-at-the-centre-of-femtech-innovation" className="group block">
+    <div className="relative aspect-square w-full overflow-hidden bg-white sm:aspect-[16/9]"><Image src="/images/insights/femtech-part2-square.webp" alt="Part 2 FemTech: Designed with women, not just for women; ACCEPT SIMS AI by BloomShield" fill sizes="(min-width: 1024px) 1050px, 100vw" className="object-contain object-center transition duration-300 group-hover:scale-[1.015]" /></div>
+    <div className="p-7 sm:p-10"><p className="eyebrow">The FemTech Ecosystem · Part 2 of 3</p>
     <h2 className="mt-4 font-display text-3xl font-semibold">Beyond the App: Putting Women at the Centre of FemTech Innovation</h2>
     <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">Dr Femi Olaleye draws on over a decade delivering screening services to more than 100,000 women to make the case for FemTech shaped by women themselves.</p>
-    <span className="mt-6 inline-flex font-bold text-teal-700">Read Part 2 — Beyond the App →</span>
+    <span className="mt-6 inline-flex font-bold text-teal-700">Read Part 2 — Beyond the App →</span></div>
   </Link>
 </section><LungCancerAwarenessCollection /><BreastCancerAwarenessCollection /><section className="mt-12 rounded-[2rem] border border-teal-900/10 p-8"><h2 className="font-display text-3xl font-semibold">{conversationsSeries.title}</h2><p className="mt-5 text-lg leading-8 text-slate-600">{conversationsSeries.description}</p><Link href={conversationsSeries.href} className="mt-6 inline-block font-bold text-teal-700">Explore Conversations →</Link></section><section className="mt-8 rounded-[2rem] border border-teal-900/10 p-8"><p className="eyebrow">Foundational archive</p><h2 className="mt-4 font-display text-3xl font-semibold">{partnershipPlaybook.title}</h2><p className="mt-5 text-lg leading-8 text-slate-600">{partnershipPlaybook.description}</p><p className="mt-6 font-bold text-teal-700">9 article slots prepared</p></section></div></InsightsShell>}
