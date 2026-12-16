@@ -115,6 +115,7 @@ export const partnershipPlaybook = {
 export const insights: InsightRecord[] = [
   {
     slug: "beyond-the-app-putting-women-at-the-centre-of-femtech-innovation",
+    linkedinDiscussionUrl: "https://lnkd.in/p/e2qEmGPB",
     href: "/insights/series-collections/beyond-the-app-putting-women-at-the-centre-of-femtech-innovation",
     title: "Beyond the App: Putting Women at the Centre of FemTech Innovation",
     area: "Series & Collections",
