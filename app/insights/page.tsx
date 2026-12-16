@@ -33,6 +33,7 @@ const areaPresentation = [
 
 export default function InsightsPage() {
   const femtechArticle = insights.find(item => item.slug === "femtech-and-the-missing-prevention-conversation")!;
+  const femtechPart2 = insights.find(item => item.slug === "beyond-the-app-putting-women-at-the-centre-of-femtech-innovation")!;
   const heraldArticle = insights.find(item => item.slug === "from-insight-to-innovation-what-comes-next")!;
   const screenConnectArticle = insights.find(item => item.slug === "screenconnect-digital-research-demonstrator")!;
   const cancerTreatmentArticle = insights.find(item => item.slug === "diagnosed-how-long-until-cancer-treatment-begins")!;
@@ -88,6 +89,15 @@ export default function InsightsPage() {
           <h3 className="mt-4 font-display text-3xl font-semibold text-ink">{femtechArticle.title}</h3>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-600">{femtechArticle.description}</p>
           <span className="mt-5 inline-flex items-center gap-2 font-bold text-teal-700">Read Part 1 <ArrowRight aria-hidden="true" size={19}/></span>
+          </div>
+        </Link>
+        <Link href={femtechPart2.href!} className="group mt-8 block overflow-hidden rounded-[2rem] border border-teal-900/10 bg-white transition hover:border-teal-700/40 hover:shadow-lg">
+          <div className="relative aspect-square w-full overflow-hidden bg-white sm:aspect-[16/9]"><Image src="/images/insights/femtech-part2-square.webp" alt="FemTech Part 2, Designed with women, not just for women, featuring ACCEPT SIMS AI by BloomShield" fill sizes="(min-width: 1024px) 1050px, 100vw" className="object-contain object-center transition duration-300 group-hover:scale-[1.015]" /></div>
+          <div className="p-7 sm:p-9">
+            <p className="eyebrow">The FemTech Ecosystem · Part 2 of 3</p>
+            <h3 className="mt-4 font-display text-3xl font-semibold text-ink">{femtechPart2.title}</h3>
+            <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-600">{femtechPart2.description}</p>
+            <span className="mt-5 inline-flex items-center gap-2 font-bold text-teal-700">Read Part 2 <ArrowRight aria-hidden="true" size={19}/></span>
           </div>
         </Link>
         <LungCancerAwarenessCollection /><BreastCancerAwarenessCollection />
