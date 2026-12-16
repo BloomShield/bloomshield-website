@@ -91,9 +91,9 @@ export default function InsightsPage() {
           <span className="mt-5 inline-flex items-center gap-2 font-bold text-teal-700">Read Part 1 <ArrowRight aria-hidden="true" size={19}/></span>
           </div>
         </Link>
-        <Link href={femtechPart2.href!} className="group mt-8 block overflow-hidden rounded-[2rem] border border-teal-900/10 bg-white transition hover:border-teal-700/40 hover:shadow-lg">
-          <div className="relative aspect-square w-full overflow-hidden bg-white sm:aspect-[16/9]"><Image src="/images/insights/femtech-part2-square.webp" alt="FemTech Part 2, Designed with women, not just for women, featuring ACCEPT SIMS AI by BloomShield" fill sizes="(min-width: 1024px) 1050px, 100vw" className="object-contain object-center transition duration-300 group-hover:scale-[1.015]" /></div>
-          <div className="p-7 sm:p-9">
+        <Link href={femtechPart2.href!} className="group mt-8 block lg:grid lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-center overflow-hidden rounded-[2rem] border border-teal-900/10 bg-white transition hover:border-teal-700/40 hover:shadow-lg">
+          <div className="relative aspect-square w-full overflow-hidden bg-white sm:aspect-[16/9] lg:aspect-square"><Image src="/images/insights/femtech-part2-square.webp" alt="FemTech Part 2, Designed with women, not just for women, featuring ACCEPT SIMS AI by BloomShield" fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-contain object-center transition duration-300 group-hover:scale-[1.015] lg:group-hover:scale-100" /></div>
+          <div className="min-w-0 p-7 sm:p-9">
             <p className="eyebrow">The FemTech Ecosystem · Part 2 of 3</p>
             <h3 className="mt-4 font-display text-3xl font-semibold text-ink">{femtechPart2.title}</h3>
             <p className="mt-4 max-w-3xl text-lg leading-8 text-slate-600">{femtechPart2.description}</p>
