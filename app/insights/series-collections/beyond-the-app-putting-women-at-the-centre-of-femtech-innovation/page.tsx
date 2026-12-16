@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { InsightArticle } from "@/components/insight-article";
 import { getInsightAuthors, insights } from "@/lib/insights";
@@ -108,6 +109,21 @@ export default function WomenCentredFemTechPage() {
       <p>We need to observe how they interact with our ideas, listen when they challenge our assumptions and be prepared to change direction.</p>
       <p>Sometimes the most valuable innovation will not be the most technologically sophisticated.</p>
       <p>It might simply be a better way for a woman to keep her screening history, find an appropriate clinic or access a preventive service with dignity and confidence.</p>
+
+      <figure className="my-12 overflow-hidden rounded-2xl border border-teal-900/10 bg-[#071b43]">
+        <Image
+          src="/images/insights/femtech-part2-accept-sims-ai.png"
+          alt="Concept illustration of ACCEPT SIMS AI with proposed screening navigation, communication, reminders and follow-up support functions."
+          width={1528}
+          height={1029}
+          sizes="(min-width: 1024px) 736px, 100vw"
+          className="h-auto w-full object-contain"
+        />
+        <figcaption className="bg-white px-5 py-4 text-sm leading-6 text-slate-600">
+          <strong>ACCEPT SIMS AI™ | By BloomShield.</strong> Exploring how AI-supported screening intelligence, referral navigation and follow-up might strengthen continuity of care. Conceptual illustration only: depicted features should not be understood as deployed functionality or evidence of clinical effectiveness.{" "}
+          <Link href="/research-innovation/accept-sims-ai" className="font-semibold text-teal-700 underline underline-offset-4 hover:text-teal-900">Explore ACCEPT SIMS AI™</Link>.
+        </figcaption>
+      </figure>
 
       <h2>The next chapter of FemTech</h2>
       <p>My journey from clinical practice and cancer prevention into digital-health innovation has reinforced one conviction:</p>
