@@ -114,6 +114,32 @@ export const partnershipPlaybook = {
 
 export const insights: InsightRecord[] = [
   {
+    slug: "beyond-the-app-putting-women-at-the-centre-of-femtech-innovation",
+    href: "/insights/series-collections/beyond-the-app-putting-women-at-the-centre-of-femtech-innovation",
+    title: "Beyond the App: Putting Women at the Centre of FemTech Innovation",
+    area: "Series & Collections",
+    collection: "The FemTech Ecosystem: From Innovation to Impact",
+    seriesPosition: 2,
+    crossTags: ["Women's Health", "User-Centred Innovation", "Co-Creation", "Digital Health"],
+    status: "published",
+    description: "Drawing on a decade delivering cancer screening to over 100,000 women in Nigeria, Dr Femi Olaleye makes the case for FemTech designed with women, not just for women.",
+    publishedAt: "16 December 2026",
+    publishedAtIso: "2026-12-16",
+    authorIds: ["femi-olaleye"],
+    tags: ["FemTech", "Women's Health", "Human-Centred Design", "Co-Creation", "Cancer Prevention", "African Healthcare", "Digital Innovation"],
+    seoTitle: "Beyond the App: Putting Women at the Centre of FemTech Innovation | BloomShield Insights",
+    seoDescription: "Part 2 of the FemTech Ecosystem: Dr Femi Olaleye draws on screening experience with over 100,000 women to argue for women-centred digital health innovation.",
+    canonicalUrl: "/insights/series-collections/beyond-the-app-putting-women-at-the-centre-of-femtech-innovation",
+    socialImage: "/images/insights/overview-hero-banner.png",
+    socialImageAlt: "BloomShield Insights — women-centred digital health innovation.",
+    socialImageWidth: 1672,
+    socialImageHeight: 941,
+    socialImageType: "image/png",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16"
+  },
+
+  {
     slug: "femtech-and-the-missing-prevention-conversation",
     linkedinDiscussionUrl: "https://lnkd.in/p/emUaUvg6",
     href: "/insights/series-collections/femtech-and-the-missing-prevention-conversation",
