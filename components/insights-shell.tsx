@@ -4,6 +4,7 @@ import { InsightsMark } from "./insights-mark";
 const links = [
   ["Overview", "/insights"],
   ["Series & Collections", "/insights#series"],
+  ["FemTech Directory", "/insights/femtech-ecosystem-directory"],
   ["Local Lens", "/insights/local-lens"],
   ["Conversations", "/insights/conversations"],
   ["Evidence & Policy", "/insights#evidence-policy"],

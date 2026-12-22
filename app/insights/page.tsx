@@ -100,6 +100,7 @@ export default function InsightsPage() {
             <span className="mt-5 inline-flex items-center gap-2 font-bold text-teal-700">Read Part 2 <ArrowRight aria-hidden="true" size={19}/></span>
           </div>
         </Link>
+        <Link href="/insights/femtech-ecosystem-directory" className="group mt-8 flex flex-col gap-4 rounded-2xl border border-teal-900/10 bg-[#062f2f] p-6 text-white sm:flex-row sm:items-center sm:justify-between sm:p-8"><div><p className="text-sm font-semibold text-[#f4c25b]">Free public resource · December 2026</p><h3 className="mt-2 font-display text-2xl font-semibold">FemTech Ecosystem Directory</h3><p className="mt-3 text-white/85">Explore 60 curated innovators, investors, funders, accelerators and research organisations.</p></div><span className="shrink-0 font-bold text-[#f4c25b]">Explore the directory →</span></Link>
         <LungCancerAwarenessCollection /><BreastCancerAwarenessCollection />
         <article className="mt-12 overflow-hidden rounded-[2.5rem] bg-[#082f36] text-white shadow-soft">
           <div className="w-full border-b border-white/10 bg-[#052b31]">
