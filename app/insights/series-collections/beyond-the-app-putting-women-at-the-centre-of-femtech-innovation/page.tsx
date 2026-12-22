@@ -76,7 +76,8 @@ export default function WomenCentredFemTechPage() {
       linkedinDiscussionDescription="What would change if women were involved from the very beginning of FemTech product design?"
       engagementContactLabel="Contact BloomShield"
       previous={{ label: "Part 1 — FemTech and the Missing Prevention Conversation", href: "/insights/series-collections/femtech-and-the-missing-prevention-conversation" }}
-      relatedContent={<section className="insight-article-end-section"><h2>The FemTech Ecosystem</h2><p>Part 2 of a three-part editorial series. Read the opening essay on prevention and follow the final instalment on the people and partnerships shaping the FemTech ecosystem.</p><Link href={collection}>Explore Series &amp; Collections</Link></section>}
+      next={{ label: "Part 3 — From Promise to Proof", href: "/insights/series-collections/from-promise-to-proof-femtech-real-health-impact" }}
+      relatedContent={<section className="insight-article-end-section"><h2>The FemTech Ecosystem</h2><p>Part 2 of a three-part editorial series. Read the opening essay on prevention and the final instalment on evidence, real health impact and ecosystem collaboration.</p><Link href={collection}>Explore Series &amp; Collections</Link></section>}
     >
       <p><strong>After more than a decade delivering cancer screening services to over 100,000 women in Nigeria, I have learnt something that no technology platform can teach you on its own: women know far more about the barriers to their healthcare than we sometimes give them credit for.</strong></p>
       <p>Having worked at the frontline of cancer prevention in one of the world&apos;s most complex and often chaotic healthcare environments, I can confidently say that I have developed an insider&apos;s understanding of what influences women&apos;s decisions about their health.</p>
@@ -132,7 +133,7 @@ export default function WomenCentredFemTechPage() {
       <p>But we must remember whose health we are ultimately seeking to improve.</p>
       <p>After a decade of listening to women, I am convinced that the most promising innovations will emerge when we stop assuming we know what women need — and invite them to help us build it.</p>
       <blockquote><p><strong>The future of FemTech should not simply be designed for women. It should be shaped by them.</strong></p></blockquote>
-      <p><em>Next in Part 3: Who Builds, Who Funds, Who Benefits? Exploring the FemTech innovation ecosystem.</em></p>
+      <p><em>Continue to <Link href="/insights/series-collections/from-promise-to-proof-femtech-real-health-impact">Part 3 of 3 — From Promise to Proof</Link>.</em></p>
     </InsightArticle>
   </>;
 }

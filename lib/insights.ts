@@ -114,6 +114,49 @@ export const partnershipPlaybook = {
 
 export const insights: InsightRecord[] = [
   {
+    "slug": "from-promise-to-proof-femtech-real-health-impact",
+    "href": "/insights/series-collections/from-promise-to-proof-femtech-real-health-impact",
+    "title": "From Promise to Proof: What Will It Take for FemTech to Deliver Real Health Impact?",
+    "area": "Series & Collections",
+    "collection": "The FemTech Ecosystem: From Innovation to Impact",
+    "seriesPosition": 3,
+    "crossTags": [
+      "Women's Health",
+      "Prevention",
+      "Clinical Evidence",
+      "Digital Health",
+      "Partnerships"
+    ],
+    "status": "published",
+    "description": "Dr Femi Olaleye concludes the FemTech editorial trilogy with a call for evidence, prevention and health-system integration — and a free ecosystem directory of 60 organisations and programmes.",
+    "image": "/images/insights/femtech-part3-hero.webp",
+    "imageAlt": "Illustrative editorial image of a woman and a female clinician discussing preventive healthcare in a clinic.",
+    "publishedAt": "22 December 2026",
+    "publishedAtIso": "2026-12-22",
+    "authorIds": [
+      "femi-olaleye"
+    ],
+    "tags": [
+      "FemTech",
+      "Women's Health",
+      "Cancer Prevention",
+      "Clinical Evidence",
+      "Health Equity",
+      "African Healthcare",
+      "FemTech Ecosystem Directory"
+    ],
+    "seoTitle": "From Promise to Proof: What Will It Take for FemTech to Deliver Real Health Impact? | BloomShield Insights",
+    "seoDescription": "Dr Femi Olaleye concludes the FemTech editorial trilogy with a call for evidence, prevention and health-system integration — and a free ecosystem directory of 60 organisations and programmes.",
+    "canonicalUrl": "/insights/series-collections/from-promise-to-proof-femtech-real-health-impact",
+    "socialImage": "/images/insights/femtech-part3-square.webp",
+    "socialImageAlt": "BloomShield Insights: From Promise to Proof, FemTech & Real Health Impact, Part 3 of 3, 2026 Year-End Editorial.",
+    "socialImageWidth": 1254,
+    "socialImageHeight": 1254,
+    "socialImageType": "image/webp",
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22"
+  },
+  {
     slug: "beyond-the-app-putting-women-at-the-centre-of-femtech-innovation",
     linkedinDiscussionUrl: "https://lnkd.in/p/e2qEmGPB",
     href: "/insights/series-collections/beyond-the-app-putting-women-at-the-centre-of-femtech-innovation",
