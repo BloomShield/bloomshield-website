@@ -115,6 +115,7 @@ export const partnershipPlaybook = {
 export const insights: InsightRecord[] = [
   {
     "slug": "from-promise-to-proof-femtech-real-health-impact",
+    "linkedinDiscussionUrl": "https://www.linkedin.com/pulse/femtech-from-promise-proof-dr-femi-olaleye-mb-chb-mba-shqce",
     "href": "/insights/series-collections/from-promise-to-proof-femtech-real-health-impact",
     "title": "From Promise to Proof: What Will It Take for FemTech to Deliver Real Health Impact?",
     "area": "Series & Collections",
