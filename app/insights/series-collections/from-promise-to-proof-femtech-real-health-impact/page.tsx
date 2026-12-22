@@ -46,7 +46,7 @@ export default function FemTechPromiseToProofPage(){
       <p>As 2026 draws to a close, I find myself reflecting on a question that has shaped this series: what would it take for FemTech to change not just the way women engage with healthcare, but the health outcomes they experience?</p>
       <p>In <Link href="/insights/series-collections/femtech-and-the-missing-prevention-conversation">Part 1</Link>, I argued that prevention deserves a more prominent place in the FemTech conversation. In <Link href="/insights/series-collections/beyond-the-app-putting-women-at-the-centre-of-femtech-innovation">Part 2</Link>, I explored why women must be active participants in the design of the solutions intended to serve them.</p>
       <p>The next challenge is to turn that promise into proof.</p>
-      <hr aria-hidden="true" className="mt-[3.25rem] mb-4 h-px w-12 border-0 bg-teal-700/30" />
+      <hr aria-hidden="true" className="mt-[3.25rem] mb-[15px] h-px w-12 border-0 bg-[#0f766e]/30" />
       <h2>Beyond adoption: what actually changes?</h2>
       <p>An app download, a reminder sent or a screening kit delivered may represent progress. But none, by itself, demonstrates that a woman&apos;s health has improved.</p>
       <p>The questions that matter are harder. Did she access screening earlier? Did she receive her result? If an abnormality was identified, did she reach the appropriate clinical service? Were financial, geographical or cultural barriers overcome?</p>
