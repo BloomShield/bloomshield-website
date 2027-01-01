@@ -1204,6 +1204,27 @@ export const insights: InsightRecord[] = [
     image: "/images/insights/conversations-saratani-ai.png",
     imageAlt: "BloomShield Insights conversation with Dr Sang’udi Sang’udi of SarataniAI about equitable cervical cancer screening.",
   },
+  {
+    slug: "prevention-gap",
+    href: "/insights/series-collections/cervical-cancer-awareness-month-2027/prevention-gap",
+    canonicalUrl: "/insights/series-collections/cervical-cancer-awareness-month-2027/prevention-gap",
+    title: "Who gets the chance to prevent cervical cancer?",
+    area: "Series & Collections",
+    collection: "Cervical Cancer Awareness Month 2027",
+    seriesPosition: 1,
+    status: "published",
+    description: "Cervical Cancer Awareness Month 2027 · Part 1 of 4. Who gets missed as England, the United States and Nigeria work towards WHO’s 90–70–90 targets?",
+    crossTags: ["Health inequalities", "Implementation science", "Cancer prevention"],
+    tags: ["Cervical screening", "HPV vaccination", "Treatment", "Health equity", "ACCEPT SIMS"],
+    keywords: ["Cervical cancer awareness month", "90 70 90", "907090", "WHO targets", "Cervical cancer elimination", "Cervical cancer screening", "Prevention gap", "USA", "UK", "Africa", "Dr Femi Olaleye", "January 2027"],
+    publishedAt: "1 January 2027",
+    publishedAtIso: "2027-01-01",
+    authorIds: ["femi-olaleye"],
+    image: "/images/insights/cervical-hero.webp",
+    imageAlt: "Cervical Cancer Awareness Month, Part 1 of 4. 90:70:90 — vaccination, screening and treatment.",
+    socialImage: "/images/insights/cervical-part-1-linkedin.webp",
+    linkedinDiscussionUrl: "https://www.linkedin.com/feed/update/urn:li:share:7544822519871033346?actorCompanyId=136127344&openCollaboratorList=false",
+  },
 ];
 
 export const insightAreas = [
