@@ -1,3 +1,4 @@
+import { CervicalSeries } from "@/components/cervical-series";
 import { ScreenSmartKentFunding } from "@/components/screensmart-kent-funding";
 import Link from "next/link";
 import Image from "next/image";
@@ -56,6 +57,7 @@ export default function Home() {
         </div>
       </div>
     </section>
+    <div className="container-page"><CervicalSeries /></div>
     <CampaignSpotlight />
     <AfricaPartnershipFeature />
     <section aria-label="BloomShield experience and partnerships" className="border-y border-teal-900/10 bg-white">
