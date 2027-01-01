@@ -50,11 +50,15 @@ export default function Page() {
           <h2 className="mt-10 font-display text-3xl font-semibold text-teal-950">What we would change on Monday morning</h2>
           <p className="mt-5">At the next service review, choose one community where fewer women complete care. Invite local women and frontline staff to identify the point where the service loses contact. Agree one change, name the person responsible and set a date to check whether the gap narrowed.</p>
           <p className="mt-5">That is also the question behind our work on ACCEPT SIMS™ in Africa. Can a team follow a woman from a screening result to a documented outcome, recognise when the next step is overdue and act while it still matters?</p>
-          <a id="accept-sims" href="https://accept-sims.bloomshield.org/" className="mx-auto my-8 block max-w-xl scroll-mt-32 overflow-hidden rounded-3xl bg-[#032e30] text-center text-white shadow-lg hover:underline">
-            <Image src="/images/insights/accept-pedestal.webp" width={1536} height={1024} sizes="(max-width: 576px) 100vw, 576px" alt="ACCEPT SIMS™ shield on a gold-trimmed teal pedestal" />
-            <span className="block px-4 pt-4 font-bold text-[#f4c25b]">Explore the ACCEPT SIMS™ demonstrator →</span>
-            <span className="block px-5 pb-5 text-base">Follow a screening referral using synthetic data.</span>
-          </a>
+          <figure id="accept-sims" className="mx-auto my-8 max-w-xl scroll-mt-32 overflow-hidden rounded-2xl border border-teal-950 bg-white">
+            <a href="https://accept-sims.bloomshield.org/" className="block">
+              <Image src="/images/insights/accept-pedestal.webp" width={1536} height={1024} sizes="(max-width: 576px) 100vw, 576px" alt="Open the ACCEPT SIMS™ research demonstrator" />
+            </a>
+            <figcaption className="bg-white p-5 text-left text-sm leading-6 text-slate-600">
+              <strong>ACCEPT SIMS™ | BloomShield.</strong> A research demonstrator that uses synthetic data to show how teams can track cervical screening results, referrals and follow-up care.
+              <a href="https://accept-sims.bloomshield.org/" className="mt-2 block font-bold text-teal-800 underline underline-offset-4">Explore the live demonstrator →</a>
+            </figcaption>
+          </figure>
           <p className="mt-5">A digital record can flag an unresolved referral. If the woman has already spent her travel money getting to a clinic that had no appointment for her, the next useful intervention may be a confirmed slot and a bus fare.</p>
           <p className="mt-5">For January, put 90–70–90 on the wall. Under each number, write the name of the community furthest from reaching it. That is where we would start.</p>
           <h2 className="mt-10 font-display text-3xl font-semibold text-teal-950">One question that cannot wait</h2>
