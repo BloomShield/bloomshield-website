@@ -15,9 +15,9 @@ export function CervicalSeries({ landing = false }: { landing?: boolean }) {
       </div>
       <ol className="grid gap-3">
         <li><Link className="block rounded-2xl bg-white p-4 font-semibold text-teal-950 hover:bg-teal-50" href="/insights/series-collections/cervical-cancer-awareness-month-2027/prevention-gap">
-          <span className="block text-sm text-teal-700">Part 1 · Global inequalities</span>
+          <span className="block text-sm text-teal-700">Part 1 · 90–70–90 and global inequalities</span>
           Who gets the chance to prevent cervical cancer? →
-          {landing && <span className="mt-2 block font-normal text-slate-600">Vaccination, screening and treatment can prevent cervical cancer. Where you live still shapes whether you can reach all three.</span>}
+          {landing && <span className="mt-2 block font-normal text-slate-600">What do WHO’s 90–70–90 targets mean in England, the United States and Nigeria? Look closely at who gets counted and who gets missed.</span>}
         </Link></li>
         <li><Link className="block rounded-2xl bg-white p-4 font-semibold text-teal-950 hover:bg-teal-50" href="/insights/series-collections/cervical-cancer-awareness-month-2027/access-england">
           <span className="block text-sm text-teal-700">Part 2 · Access in England</span>
