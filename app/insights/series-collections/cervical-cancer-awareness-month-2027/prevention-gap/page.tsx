@@ -71,6 +71,14 @@ export default function Page() {
       editorialHeroFirst
       heroImageClassName="object-contain object-center"
       domains={["People", "Partnerships", "Systems", "Innovation", "Equity", "Impact"]}
+      linkedinBeforeContact
+      linkedinDiscussionCard
+      linkedinDiscussionImage="/images/insights/cervical-part-1-linkedin.webp"
+      linkedinDiscussionImageClassName="object-contain"
+      linkedinDiscussionUrl={"https://www.linkedin.com/feed/update/urn:li:share:7544822519871033346?actorCompanyId=136127344&openCollaboratorList=false"}
+      linkedinDiscussionTitle="Join the discussion on LinkedIn"
+      linkedinDiscussionDescription="A district reaches 70% screening coverage. One neighbourhood reaches just 30%. Where would you start to close that gap?"
+      linkedinDiscussionLinkLabel="Share your perspective on LinkedIn"
       reflectionQuestion="Which community in your area is furthest from reaching the 90–70–90 targets? What would you change first?"
       references={references}
       referencesHeading="Sources and further reading"
