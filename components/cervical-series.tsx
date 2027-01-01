@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export function CervicalSeries({ landing = false }: { landing?: boolean }) {
@@ -5,6 +6,9 @@ export function CervicalSeries({ landing = false }: { landing?: boolean }) {
   return (
     <section className="my-10 grid gap-7 rounded-[2rem] bg-[#062f2f] p-6 text-white sm:p-10 lg:grid-cols-2 lg:items-center">
       <div>
+        <Link className="mb-6 block" href="/insights/series-collections/cervical-cancer-awareness-month-2027/prevention-gap">
+          <Image src="/images/insights/cervical-card.webp" alt="Read Part 1 of 4 · Cervical Cancer Awareness Month · 90:70:90" width={1254} height={1254} className="mx-auto h-auto w-full max-w-sm rounded-2xl" sizes="(max-width: 420px) 90vw, 384px" />
+        </Link>
         <p className="text-sm font-bold text-[#f4c25b]">January 2027 · Cervical Cancer Awareness Month</p>
         <Heading className="mt-4 font-display text-3xl font-semibold sm:text-4xl">Cervical cancer prevention and the inequality gap</Heading>
         <p className="mt-4 leading-7 text-teal-50">From a GP booking in England to a referral in south-west Nigeria, follow the gaps in care and explore how we can measure whether digital tools help close them.</p>

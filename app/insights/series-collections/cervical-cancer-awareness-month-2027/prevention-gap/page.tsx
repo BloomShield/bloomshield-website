@@ -1,9 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import { InsightsShell } from "@/components/insights-shell";
 
 export const metadata = {
   title: "Who gets the chance to prevent cervical cancer? | BloomShield Insights",
   description: "What do WHO’s 90–70–90 targets mean in England, the United States and Nigeria? Look closely at who gets counted and who gets missed.",
+  openGraph: { images: ["/images/insights/cervical-hero.webp"] },
   alternates: { canonical: "/insights/series-collections/cervical-cancer-awareness-month-2027/prevention-gap" },
 };
 
@@ -12,6 +14,7 @@ export default function Page() {
     <InsightsShell>
       <div className="container-page py-14">
         <Link className="font-bold text-teal-700" href="/insights/series-collections/cervical-cancer-awareness-month-2027">← All four articles</Link>
+        <Image src="/images/insights/cervical-hero.webp" alt="BloomShield Insights · Cervical Cancer Awareness Month, Part 1 of 4. 90:70:90 — vaccination, screening and treatment." width={1672} height={941} priority sizes="(max-width: 1152px) 100vw, 1152px" className="mx-auto mt-8 h-auto w-full max-w-6xl rounded-2xl" />
         <article className="mx-auto mt-10 max-w-3xl text-lg leading-8 text-slate-700">
           <p className="eyebrow">Cervical Cancer Awareness Month · January 2027 · Part 1 of 4</p>
           <h1 className="heading mt-5">Who gets the chance to prevent cervical cancer?</h1>
@@ -47,6 +50,11 @@ export default function Page() {
           <h2 className="mt-10 font-display text-3xl font-semibold text-teal-950">What we would change on Monday morning</h2>
           <p className="mt-5">At the next service review, choose one community where fewer women complete care. Invite local women and frontline staff to identify the point where the service loses contact. Agree one change, name the person responsible and set a date to check whether the gap narrowed.</p>
           <p className="mt-5">That is also the question behind our work on ACCEPT SIMS™ in Africa. Can a team follow a woman from a screening result to a documented outcome, recognise when the next step is overdue and act while it still matters?</p>
+          <a id="accept-sims" href="https://accept-sims.bloomshield.org/" className="mx-auto my-8 block max-w-xl scroll-mt-32 overflow-hidden rounded-3xl bg-[#032e30] text-center text-white shadow-lg hover:underline">
+            <Image src="/images/insights/accept-pedestal.webp" width={1536} height={1024} sizes="(max-width: 576px) 100vw, 576px" alt="ACCEPT SIMS™ shield on a gold-trimmed teal pedestal" />
+            <span className="block px-4 pt-4 font-bold text-[#f4c25b]">Explore the ACCEPT SIMS™ demonstrator →</span>
+            <span className="block px-5 pb-5 text-base">Follow a screening referral using synthetic data.</span>
+          </a>
           <p className="mt-5">A digital record can flag an unresolved referral. If the woman has already spent her travel money getting to a clinic that had no appointment for her, the next useful intervention may be a confirmed slot and a bus fare.</p>
           <p className="mt-5">For January, put 90–70–90 on the wall. Under each number, write the name of the community furthest from reaching it. That is where we would start.</p>
           <h2 className="mt-10 font-display text-3xl font-semibold text-teal-950">One question that cannot wait</h2>
