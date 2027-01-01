@@ -13,7 +13,7 @@ export default function Page() {
   return (
     <InsightsShell>
       <div className="container-page py-14">
-        <Link className="font-bold text-teal-700" href="/insights/series-collections/cervical-cancer-awareness-month-2027">← All four articles</Link>
+        <Link className="font-bold text-teal-700" href="/insights/series-collections/cervical-cancer-awareness-month-2027">← Series overview</Link>
         <Image src="/images/insights/cervical-hero.webp" alt="BloomShield Insights · Cervical Cancer Awareness Month, Part 1 of 4. 90:70:90 — vaccination, screening and treatment." width={1672} height={941} priority sizes="(max-width: 1152px) 100vw, 1152px" className="mx-auto mt-8 h-auto w-full max-w-6xl rounded-2xl" />
         <article className="mx-auto mt-10 max-w-3xl text-lg leading-8 text-slate-700">
           <p className="eyebrow">Cervical Cancer Awareness Month · January 2027 · Part 1 of 4</p>
@@ -74,7 +74,8 @@ export default function Page() {
             <li><Link href="https://www.nhs.uk/conditions/cervical-cancer/symptoms/">NHS · Symptoms</Link></li>
             <li><Link href="/cancer-prevention-screening/cervical-screening#faqs">Cervical screening FAQs</Link></li>
           </ul>
-          <Link className="block border-t pt-6 font-bold text-teal-800" href="/insights/series-collections/cervical-cancer-awareness-month-2027/access-england">Next · What would make this appointment possible? →</Link>
+          <Link className="block border-t pt-6 font-bold text-teal-800" href="/insights/series-collections/cervical-cancer-awareness-month-2027">View the 4-part series →</Link>
+          <p className="mt-2 text-base">Coming 8 January · What would make this appointment possible?</p>
         </article>
       </div>
     </InsightsShell>
